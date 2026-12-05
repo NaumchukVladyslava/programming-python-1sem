@@ -1,0 +1,80 @@
+[
+  {
+    "date": "2026-09-28",
+    "category": "shopping",
+    "amount": 6245.0,
+    "comment": "online store order"
+  },
+  {
+    "date": "2026-09-28",
+    "category": "food",
+    "amount": 1093.0,
+    "comment": "semi-finished food"
+  },
+  {
+    "date": "2026-09-28",
+    "category": "food",
+    "amount": 136.0,
+    "comment": "EFood groceries"
+  },
+  {
+    "date": "2026-09-30",
+    "category": "sweets",
+    "amount": 650.0,
+    "comment": "Cake lovely bento cake"
+  },
+  {
+    "date": "2026-10-01",
+    "category": "transport",
+    "amount": 100.0,
+    "comment": "JET.UA scooter rental"
+  },
+  {
+    "date": "2026-10-05",
+    "category": "household",
+    "amount": 399.0,
+    "comment": "cleaning products ChystoTak"
+  },
+  {
+    "date": "2026-10-05",
+    "category": "transport",
+    "amount": 90.0,
+    "comment": "JET.UA scooter rental"
+  },
+  {
+    "date": "2026-10-05",
+    "category": "food",
+    "amount": 510.0,
+    "comment": "Rukola food delivery"
+  },
+  {
+    "date": "2026-10-05",
+    "category": "coffee",
+    "amount": 256.0,
+    "comment": "GoodMorning coffee"
+  },
+  {
+    "date": "2026-10-06",
+    "category": "food",
+    "amount": 560.0,
+    "comment": "sweets at Silpo"
+  },
+  {
+    "date": "2026-10-06",
+    "category": "rent",
+    "amount": 3500.0,
+    "comment": "part of apartment rent"
+  },
+  {
+    "date": "2026-10-07",
+    "category": "food",
+    "amount": 387.0,
+    "comment": "dinner at Silpo"
+  },
+  {
+    "date": "2026-12-04",
+    "category": "food",
+    "amount": 120.0,
+    "comment": "test record"
+  }
+]

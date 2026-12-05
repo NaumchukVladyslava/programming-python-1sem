@@ -1,0 +1,14 @@
+2026-09-28 | shopping | 6245.00 UAH | online store order
+2026-09-28 | food | 1093.00 UAH | semi-finished food
+2026-09-28 | food | 136.00 UAH | EFood groceries
+2026-09-30 | sweets | 650.00 UAH | Cake lovely bento cake
+2026-10-01 | transport | 100.00 UAH | JET.UA scooter rental
+2026-10-05 | household | 399.00 UAH | cleaning products ChystoTak
+2026-10-05 | transport | 90.00 UAH | JET.UA scooter rental
+2026-10-05 | food | 510.00 UAH | Rukola food delivery
+2026-10-05 | coffee | 256.00 UAH | GoodMorning coffee
+2026-10-06 | food | 560.00 UAH | sweets at Silpo
+2026-10-06 | rent | 3500.00 UAH | part of apartment rent
+2026-10-07 | food | 387.00 UAH | dinner at Silpo
+
+Total: 13926.00 UAH
